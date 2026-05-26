@@ -1,0 +1,41 @@
+/home/student
+total 72K
+drwxr-xr-x  19 root root 4.0K May 18 19:00 .
+drwxr-xr-x  19 root root 4.0K May 18 19:00 ..
+lrwxrwxrwx   1 root root    7 Apr 22 12:00 bin -> usr/bin
+drwxr-xr-x   2 root root 4.0K Apr 22 12:00 boot
+drwxr-xr-x  16 root root 3.8K May 18 19:01 dev
+drwxr-xr-x  90 root root 4.0K May 18 19:01 etc
+drwxr-xr-x   3 root root 4.0K May 18 19:01 home
+lrwxrwxrwx   1 root root    7 Apr 22 12:00 lib -> usr/lib
+drwxr-xr-x   2 root root 4.0K Apr 22 12:00 media
+drwxr-xr-x   2 root root 4.0K Apr 22 12:00 mnt
+drwxr-xr-x   2 root root 4.0K Apr 22 12:00 opt
+dr-xr-xr-x 200 root root    0 May 18 19:01 proc
+drwx------   5 root root 4.0K May 18 19:01 root
+drwxr-xr-x  28 root root  900 May 18 19:01 run
+lrwxrwxrwx   1 root root    8 Apr 22 12:00 sbin -> usr/sbin
+drwxr-xr-x   2 root root 4.0K Apr 22 12:00 srv
+dr-xr-xr-x  13 root root    0 May 18 19:01 sys
+drwxrwxrwt  12 root root 4.0K May 18 19:01 tmp
+drwxr-xr-x  14 root root 4.0K Apr 22 12:00 usr
+drwxr-xr-x  13 root root 4.0K Apr 22 12:00 var
+-rw-r--r-- 1 root root  302 May 18 19:01 resolv.conf
+-rw-r--r-- 1 root root  552 May 18 19:01 hosts
+-rw-r--r-- 1 root root  112 May 18 19:01 hostname
+-rw-r--r-- 1 root root  846 May 18 19:00 profile
+-rw-r--r-- 1 root root  321 May 18 19:00 bash.bashrc
+-rw-r--r-- 1 root root  123 May 18 19:00 environment
+-rw-r--r-- 1 root root  764 May 18 19:00 passwd
+-rw-r--r-- 1 root root  621 May 18 19:00 group
+-rw-r--r-- 1 root root  277 May 18 19:00 fstab
+-rw-r--r-- 1 root root  111 May 18 19:00 issue
+/
+ /home/student
+├── lab
+│   └── task1
+├── Downloads
+├── Documents
+└── pw_1
+
+4 directories, 0 files
